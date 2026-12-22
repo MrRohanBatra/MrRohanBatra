@@ -10,8 +10,7 @@ Backend developer and B.Tech IT student at JIIT Noida (class of 2027), based in 
 
 | Project | What it is | Built with |
 |---|---|---|
-| [**Nodified**](https://github.com/MrRohanBatra/nodified) | Platform for developer tools, starting with API monitoring: gateway, identity and monitor services | Java, Spring Boot, gRPC, PostgreSQL |
-| [**FableFit**](https://github.com/MrRohanBatra/Fablefit) | Backend for a clothing store, split into gateway, identity and commerce services | Java 21, Spring Boot, PostgreSQL |
+| [**FableFit**](https://github.com/MrRohanBatra/Fablefit) | Java backend for a clothing store. Sign-in, tenants and role-based permissions so far; the store comes next | Java 21, Spring Boot, PostgreSQL |
 | [**SeniorLife OS**](https://github.com/SeniorLife-Major/SeniorLifeOS) | Assistant that helps older people in India manage documents and find doctors. Team project; I worked mainly on CI/CD and Kubernetes | FastAPI, React, LangGraph, K3s, ArgoCD |
 | [**Local AI Agent**](https://github.com/MrRohanBatra/agent) | Tool-calling assistant that runs on a local Qwen model, with memory and speech | Python, Ollama, Piper TTS |
 | [**AutoVision**](https://github.com/MrRohanBatra/AutoVision) | Reads number plates from camera feeds, controlled through a Telegram bot | Python, YOLO, OpenCV |
@@ -33,4 +32,4 @@ Backend developer and B.Tech IT student at JIIT Noida (class of 2027), based in 
 
 ## 📫 Contact
 
-[Website](https://rohan.org.in) · [LinkedIn](https://www.linkedin.com/in/rohan-batra160705) · [Email](mailto:rohanbatra.in@gmail.com) · [Stack Overflow](https://stackoverflow.com/users/30116699)
+[Website](https://mrrohanbatra.github.io) · [LinkedIn](https://www.linkedin.com/in/rohan-batra160705) · [Email](mailto:rohanbatra.in@gmail.com) · [Stack Overflow](https://stackoverflow.com/users/30116699)
